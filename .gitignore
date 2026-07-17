@@ -1,0 +1,7 @@
+# Your purchased program lives here — never commit someone's paid content
+guide/*
+!guide/.gitkeep
+
+.DS_Store
+.claude/settings.local.json
+.obsidian/workspace*
