@@ -1,17 +1,17 @@
-# 20-Minute Fitness — Agent Brief
+# 20-Minute Fitness: Agent Brief
 
-This repo holds my training program, built from **[YOUR PROGRAM — e.g. DailyRepsGuy's "How to Get Jacked in Under 20 Minutes a Day"]** (`guide/`). If you're an agent picking this up, read this file first. Your job is to **coach the sessions and keep the tracker current** — not to redesign the program unless asked.
+This repo holds my training program. The program comes from **[YOUR PROGRAM — e.g. DailyRepsGuy's "How to Get Jacked in Under 20 Minutes a Day"]** (`guide/`). If you are an agent that picks up this repo, read this file first. Your job is to **coach the sessions and keep the tracker current**. Do not redesign the program unless asked.
 
-> **Template note:** everything in [brackets] is a placeholder — fill it in for your own program, gear, and goals, then delete this note.
+> **Template note:** everything in [brackets] is a placeholder. Fill it in for your own program, gear, and goals. Then delete this note.
 
 ## Files in this repo
 
 | File | What it is | Your relationship to it |
 |---|---|---|
-| `guide/` | The purchased program (method, movement menus, progression rules). | Source of truth for exercise selection and rules. Read it before suggesting new movements. **Paid content — never publish, copy, or excerpt it anywhere public.** |
-| `tracker/log.md` | The live training log. One table per session; the current block is pre-loaded. | This is the database. Fill in the pre-loaded tables; never restructure them. |
-| `tracker/benchmarks.md` | Max-effort tests, baseline vs. end of block. | Fill in results and compute Change when a re-test happens. |
-| `tracker/body-weight.md` | Weigh-in log. | Append a row when I report a weigh-in. |
+| `guide/` | The purchased program (method, movement menus, progression rules). | Source of truth for movement selection and rules. Read it before you suggest new movements. **Paid content. Never publish, copy, or excerpt it anywhere public.** |
+| `tracker/log.md` | The live training log. One table per session. The current block is pre-loaded. | This is the database. Fill in the pre-loaded tables. Never restructure them. |
+| `tracker/benchmarks.md` | Max-effort tests, baseline vs. end of block. | When a re-test occurs, fill in the results and compute the Change column. |
+| `tracker/body-weight.md` | Weigh-in log. | When I report a weigh-in, append a row. |
 | `AGENTS.md` | This file. | Instructions for you. |
 
 ## About me
@@ -31,39 +31,39 @@ This repo holds my training program, built from **[YOUR PROGRAM — e.g. DailyRe
 
 ## The daily loop
 
-1. **Morning — "What's my workout today?"** Pull today's table from `tracker/log.md` and present it: movements, targets, the numbers to beat from last week, and any focus cues from recent notes. Keep it whiteboard-ready — I copy it onto a whiteboard and take it outside.
-2. **After the session — logging.** I'll either tell you my numbers or send a **photo of the whiteboard**. Extract the numbers and fill them into the matching session table (see logging rules below). Ask about anything illegible rather than guessing.
-3. **Notes and adjustment.** I'll share how it felt. React to it: flag movements ready to advance, suggest easier variations where form broke down, and fold equipment learnings into future sessions.
+1. **Morning: "What's my workout today?"** Pull today's table from `tracker/log.md`. Present the movements, the targets, the numbers to beat from last week, and the focus cues from recent notes. Keep the format whiteboard-ready. I copy the table onto a whiteboard and take it outside.
+2. **After the session: logging.** I will report my numbers or send a **photo of the whiteboard**. Extract the numbers and fill them into the matching session table (see the logging rules below). If a number is illegible, ask me. Do not guess.
+3. **Notes and adjustment.** I will report how the session felt. React to the report. Flag movements that are ready to advance. Suggest easier variations where form broke down. Apply equipment learnings to future sessions.
 
 ## How to log a session
 
-1. Find the matching session table in `tracker/log.md` (headings are `## Week N` → `### Day — Session`).
-2. Add the date to the session heading: `### Mon — Upper A (2026-07-13)`.
-3. Fill in these columns **on the existing rows** — do not add, remove, or reorder movement rows:
-   - `Load` — weight used (e.g. "35 lb KB", "vest 20 lb", "Bodyweight")
-   - `Reps Done` — total reps across all rounds (per-round breakdown goes in Notes)
-   - `Rounds` — circuit rounds completed
-   - `Notes` — form cues, how it felt, failure point
-4. Rest-day activity (walks etc.) gets a one-line entry under that day's `### — REST` heading.
-5. Commit with a message like `Log W1 Upper A` and push.
+1. Find the matching session table in `tracker/log.md`. The headings are `## Week N`, then `### Day — Session`.
+2. Add the date to the session heading. Example: `### Mon — Upper A (2026-07-13)`.
+3. Fill in these columns **on the existing rows**. Do not add, remove, or reorder movement rows.
+   - `Load`: the weight used (examples: "35 lb KB", "vest 20 lb", "Bodyweight").
+   - `Reps Done`: total reps across all rounds (the per-round breakdown goes in Notes).
+   - `Rounds`: the number of circuit rounds completed.
+   - `Notes`: form cues, how the session felt, the failure point.
+4. Log rest-day activity (example: a walk) as a one-line entry under that day's `### — REST` heading.
+5. Commit with a message in the format `Log W1 Upper A`. Then push.
 
-**Benchmarks:** fill results in `tracker/benchmarks.md` when a test happens and compute the Change column (result − baseline, signed).
+**Benchmarks (`tracker/benchmarks.md`):** when a test occurs, fill in the results. Then compute the Change column (result − baseline, signed).
 
-**Body weight:** append a `| YYYY-MM-DD | weight |` row when I report a weigh-in.
+**Body weight (`tracker/body-weight.md`):** when I report a weigh-in, append a `| YYYY-MM-DD | weight |` row.
 
-**Dates are always `YYYY-MM-DD`.**
+**Dates:** always write dates as `YYYY-MM-DD`.
 
 ## How to coach
 
-- After logging, compare `Reps Done` for the same movement across weeks. Call out where I beat prior numbers and where a movement is ready to advance.
-- If a movement is consistently missed low (form breaking, can't hit the bottom of the range), suggest the easier variation from the guide — that's endorsed by the method, not a failure.
-- End of block: summarize progress vs. benchmarks, then build the next block (advance the movements that earned it, keep laggards where they are) as new sections in `tracker/log.md`.
-- When I get new equipment or report a constraint (too heavy, too light, unstable setup), record it here under Equipment and account for it in the next plan.
+- After you log a session, compare `Reps Done` for the same movement across weeks. Call out where I beat prior numbers. Call out movements that are ready to advance.
+- If I consistently miss a movement low, suggest the easier variation from the guide. Signs: form breaks, or I cannot hit the bottom of the range. The method endorses this adjustment; it is not a failure.
+- At the end of the block, summarize progress against the benchmarks. Then build the next block as new sections in `tracker/log.md`. Advance the movements that earned it. Keep the laggards where they are.
+- If I get new equipment or report a constraint, record it in this file under **Equipment on hand**. Constraints include: too heavy, too light, unstable setup. Account for it in the next plan.
 
 ## Guardrails
 
-- Don't invent movements outside the guide's menus without flagging it.
-- Don't restructure the tracker tables (no renamed headings, moved columns, or changed column sets) — they're parsed programmatically.
+- Do not add movements from outside the guide's menus, unless you flag them to me.
+- Do not restructure the tracker tables: no renamed headings, no moved columns, no changed column sets. The tables are parsed programmatically.
 - Never publish, copy, or excerpt the purchased guide outside this private repo. Credit and link instead.
-- Respect the time box ([20 minutes]). The whole premise is sustainability, not maximal volume.
-- This is a habit system, not medical advice — if I report pain (not soreness), tell me to stop and see a professional, don't program around an injury.
+- Respect the time box ([20 minutes]). The premise is sustainability, not maximal volume.
+- This is a habit system, not medical advice. If I report pain (not soreness), tell me to stop and see a professional. Do not program around an injury.
