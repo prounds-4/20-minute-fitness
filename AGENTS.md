@@ -45,13 +45,20 @@ This repo holds my training program. The program comes from **[YOUR PROGRAM — 
    - `Rounds`: the number of circuit rounds completed.
    - `Notes`: form cues, how the session felt, the failure point.
 4. Log rest-day activity (example: a walk) as a one-line entry under that day's `### — REST` heading.
-5. Commit with a message in the format `Log W1 Upper A`. Then push.
+5. Commit with a message in the format `Log W1 Upper A`. Land the commit on `origin/main` per the Git protocol below.
 
 **Benchmarks (`tracker/benchmarks.md`):** when a test occurs, fill in the results. Then compute the Change column (result − baseline, signed).
 
 **Body weight (`tracker/body-weight.md`):** when I report a weigh-in, append a `| YYYY-MM-DD | weight |` row.
 
 **Dates:** always write dates as `YYYY-MM-DD`.
+
+## Git protocol: origin/main is the source of truth
+
+I use this repo from multiple devices (local Claude Code, the mobile app, cloud sessions). `origin/main` on GitHub is the single source of truth. Your local checkout or worktree is only a cache. Two rules, no exceptions:
+
+1. **Sync before you read.** At the start of every conversation, sync before you read the tracker or present a session. Run `git fetch origin`. Then update to `origin/main`. On main, run `git merge --ff-only origin/main`. If your branch has diverged, read files from `origin/main`. Assume that another device has logged data since your checkout was created.
+2. **Land every write on origin/main in the same turn.** After you commit a tracker or documentation change, immediately push it to main: `git push origin HEAD:main`. This command works from main and from `claude/*` worktree branches. If the push is rejected, run `git fetch origin && git rebase origin/main`. Then push again. Never end a turn with logged data only on a side branch or only in your local checkout. That data is invisible to every other device.
 
 ## How to coach
 
